@@ -1,6 +1,4 @@
-
 name: Build Arnoob El Faseeh Android APK
-
 on:
   push:
     branches:
